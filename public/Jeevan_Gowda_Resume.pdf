@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1419 >>
+stream
+BT
+/F2 18 Tf 50 750 Td (JEEVAN GOWDA) Tj
+/F1 10 Tf 0 -16 Td (B.Tech CSE \(AI & ML\) Student | REVA University \(Expected 2029\)) Tj
+0 -14 Td (Email: jeevangowdajeevan763@gmail.com | Phone: 9980511614) Tj
+0 -14 Td (GitHub: github.com/jeevangowdajeevan763-git | LinkedIn: linkedin.com/in/jeevan-gowda-7b41573a7) Tj
+/F2 12 Tf 0 -26 Td (EDUCATION) Tj
+/F1 10 Tf 0 -15 Td (B.Tech in Computer Science & Engineering \(AI & ML\) - REVA University \(Expected 2029\)) Tj
+0 -14 Td (Academic Performance: 9.45 SGPA in Semester 1 | 9.29 SGPA in Semester 2) Tj
+0 -14 Td (Pre-University Course \(PUC\) - STG Pre University College \(94%\)) Tj
+/F2 12 Tf 0 -24 Td (TECHNICAL SKILLS) Tj
+/F1 10 Tf 0 -15 Td (Languages: C, Python, Java, HTML, CSS, JavaScript) Tj
+0 -14 Td (Databases & Tools: MySQL, Firebase, GitHub) Tj
+/F2 12 Tf 0 -24 Td (PROJECTS) Tj
+/F1 10 Tf 0 -15 Td (- SafeDose AI: AI-assisted medicine & prescription guidance using OCR, NLP & voice assistance.) Tj
+0 -14 Td (- Farmer Connect: Agriculture-focused concept for water/pump info & agricultural needs.) Tj
+0 -14 Td (- PKL Ticket Booking: Ticket booking web application.) Tj
+0 -14 Td (- SignSpeak: Sign language recognition application.) Tj
+/F2 12 Tf 0 -24 Td (CERTIFICATIONS) Tj
+/F1 10 Tf 0 -15 Td (- Data Analysis with Python \(IBM\)) Tj
+0 -14 Td (- Python for Data Science \(IBM\)) Tj
+0 -14 Td (- Complete Data Structures and Algorithms Course in Python \(Udemy\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001722 00000 n 
+0000001792 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1867
+%%EOF
